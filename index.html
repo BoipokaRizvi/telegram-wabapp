@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Telegram WebApp</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <h2>হ্যালো 👋 GitHub Pages WebApp</h2>
+  <button onclick="sendData()">Send Data</button>
+
+  <script>
+    let tg = window.Telegram.WebApp;
+    tg.expand();
+
+    function sendData() {
+      tg.sendData("Hello from GitHub Pages!");
+    }
+  </script>
+</body>
+</html>
